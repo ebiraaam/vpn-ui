@@ -127,7 +127,7 @@ Live verification on 65.109.217.240 (same tunnel, same account):
 BUILD CAVEAT: the fix lives in the `third_party/Xray-core` submodule. `build.sh` re-syncs
 submodules and REWINDS a submodule that is ahead of the recorded gitlink, which would
 silently drop this patch (the same trap documented for telemt). Until the gitlink is
-committed in the parent AND `8e8581e1` is pushed to `Sir-MmD/Xray-core`, build with
+committed in the parent AND `8e8581e1` is pushed to `ebiraaam/Xray-core`, build with
 `SKIP_SUBMODULES=1` (add `CORE_FORCE=1` to force a core rebuild).
 
 ### 3. User Limit K>1 gave every device the SAME tunnel IP (FIXED - per-device keypairs)

@@ -1,12 +1,12 @@
 [English](/README.md) | [فارسی](/README_FA.md) | [العربية](/README_AR.md) | [中文](/README_ZH.md) | [Español](/README_ES.md) | [Русский](/README_RU.md) | [Türkçe](/README_TR.md)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Sir-MmD/vpn-ui/refs/heads/main/media/logo.png" alt="VPN-UI Logo" width="260">
+  <img src="https://raw.githubusercontent.com/ebiraaam/vpn-ui/refs/heads/main/media/logo.png" alt="VPN-UI Logo" width="260">
 </p>
 
 هذا المشروع هو نسخة مُطوّرة من لوحة **[3X-UI](https://github.com/MHSanaei/3x-ui)** (الإصدار 2.9.3). يهدف هذا المشروع إلى إضافة بروتوكولات مختلفة وتقديمه كلوحة شاملة مع دعم إمكانيات **Xray-core**.
 
-![نظرة عامة](https://raw.githubusercontent.com/Sir-MmD/vpn-ui/refs/heads/main/media/overview.png)
+![نظرة عامة](https://raw.githubusercontent.com/ebiraaam/vpn-ui/refs/heads/main/media/overview.png)
 
 ## البروتوكولات الجديدة
 
@@ -31,7 +31,7 @@
 - إضافة **Encryption** من نوعَي **AES-256-GCM** و **AES-128-GCM** إلى بروتوكول **Shadowsocks**
 - دعم **XHTTP Object** في **Inbound** و **Outbound**
 - سكربت التثبيت التلقائي لـ **[WARP-CLI](https://github.com/Sir-MmD/warp-cli)** (النسخة الرسمية من Cloudflare)
-- نواة [**Xray-core** المُعدَّلة](https://github.com/Sir-MmD/Xray-core) لإصلاح خطأ «Unsupported Cipher» في بروتوكول **Shadowsocks**
+- نواة [**Xray-core** المُعدَّلة](https://github.com/ebiraaam/Xray-core) لإصلاح خطأ «Unsupported Cipher» في بروتوكول **Shadowsocks**
 - تجميع جميع الملفات (Geofile و Xray-core ونوى الـ Backend) داخل ملف ثنائي (binary) واحد
 - تصدير روابط الحسابات بصيغة **TXT** و **PDF**
 - إمكانية **تجميد (Freeze)** الحسابات
@@ -69,7 +69,7 @@
 ## تثبيت اللوحة
 
 ```bash
-curl -Ls https://raw.githubusercontent.com/Sir-MmD/vpn-ui/refs/heads/main/deploy.sh | sudo bash
+curl -Ls https://raw.githubusercontent.com/ebiraaam/vpn-ui/refs/heads/main/deploy.sh | sudo bash
 ```
 
 ## إزالة اللوحة
@@ -200,13 +200,13 @@ flowchart TB
 ## البناء من المصدر
 
 ```bash
-git clone https://github.com/Sir-MmD/vpn-ui.git && cd vpn-ui
+git clone https://github.com/ebiraaam/vpn-ui.git && cd vpn-ui
 ./build.sh
 ```
 
 ## اختبار E2E
 
-![اختبار E2E](https://raw.githubusercontent.com/Sir-MmD/vpn-ui/refs/heads/main/media/test_unit.png)
+![اختبار E2E](https://raw.githubusercontent.com/ebiraaam/vpn-ui/refs/heads/main/media/test_unit.png)
 
 صُمِّم لهذا المشروع اختبار **E2E** كامل بلغة Python داخل مجلد `test_unit` يمكنك استخدامه. وخطواته كالتالي:
 

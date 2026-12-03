@@ -1,12 +1,12 @@
 [English](/README.md) | [فارسی](/README_FA.md) | [العربية](/README_AR.md) | [中文](/README_ZH.md) | [Español](/README_ES.md) | [Русский](/README_RU.md) | [Türkçe](/README_TR.md)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Sir-MmD/vpn-ui/refs/heads/main/media/logo.png" alt="VPN-UI Logo" width="260">
+  <img src="https://raw.githubusercontent.com/ebiraaam/vpn-ui/refs/heads/main/media/logo.png" alt="VPN-UI Logo" width="260">
 </p>
 
 Этот проект — улучшенная версия панели **[3X-UI](https://github.com/MHSanaei/3x-ui)** (версии 2.9.3). Цель проекта — добавить различные протоколы и реализовать её как комплексную панель с поддержкой возможностей **Xray-core**.
 
-![Общий вид](https://raw.githubusercontent.com/Sir-MmD/vpn-ui/refs/heads/main/media/overview.png)
+![Общий вид](https://raw.githubusercontent.com/ebiraaam/vpn-ui/refs/heads/main/media/overview.png)
 
 ## Новые протоколы
 
@@ -31,7 +31,7 @@
 - Добавление **Encryption** **AES-256-GCM** и **AES-128-GCM** в протокол **Shadowsocks**
 - Поддержка **XHTTP Object** в **Inbound** и **Outbound**
 - Скрипт автоматической установки **[WARP-CLI](https://github.com/Sir-MmD/warp-cli)** (официальная версия Cloudflare)
-- [Пропатченное ядро **Xray-core**](https://github.com/Sir-MmD/Xray-core) для устранения ошибки «Unsupported Cipher» в протоколе **Shadowsocks**
+- [Пропатченное ядро **Xray-core**](https://github.com/ebiraaam/Xray-core) для устранения ошибки «Unsupported Cipher» в протоколе **Shadowsocks**
 - Объединение всех файлов (Geofile, Xray-core и ядер Backend) в один единый бинарный файл
 - Экспорт ссылок аккаунтов в форматах **TXT** и **PDF**
 - Возможность **заморозки (Freeze)** аккаунтов
@@ -69,7 +69,7 @@
 ## Установка панели
 
 ```bash
-curl -Ls https://raw.githubusercontent.com/Sir-MmD/vpn-ui/refs/heads/main/deploy.sh | sudo bash
+curl -Ls https://raw.githubusercontent.com/ebiraaam/vpn-ui/refs/heads/main/deploy.sh | sudo bash
 ```
 
 ## Удаление панели
@@ -200,13 +200,13 @@ flowchart TB
 ## Компиляция из исходного кода
 
 ```bash
-git clone https://github.com/Sir-MmD/vpn-ui.git && cd vpn-ui
+git clone https://github.com/ebiraaam/vpn-ui.git && cd vpn-ui
 ./build.sh
 ```
 
 ## E2E-тест
 
-![Тест E2E](https://raw.githubusercontent.com/Sir-MmD/vpn-ui/refs/heads/main/media/test_unit.png)
+![Тест E2E](https://raw.githubusercontent.com/ebiraaam/vpn-ui/refs/heads/main/media/test_unit.png)
 
 Для этого проекта разработан полноценный **E2E**-тест на Python в папке `test_unit`, которым вы можете воспользоваться. Порядок действий следующий:
 

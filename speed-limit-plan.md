@@ -48,7 +48,7 @@ do not have that problem, because we hand out the addresses.
 
 ## Recommended design: patch the dispatcher in our Xray fork
 
-We already maintain `Sir-MmD/Xray-core` as a pinned submodule with a custom
+We already maintain `ebiraaam/Xray-core` as a pinned submodule with a custom
 patch, built by `build/core/build.sh`. The seam is stable and tiny.
 
 ### TWO seams, not one. This is the thing to get right.
